@@ -139,7 +139,7 @@ enum StickerExportRenderer {
         let shadowHex: UInt = style.background.prefersLightForeground ? 0x000000 : 0x4A3219
         context.saveGState()
         context.setShadow(
-            offset: CGSize(width: 0, height: max(3.0, minSide * 0.0085)),
+            offset: CGSize(width: 0, height: -max(3.0, minSide * 0.0085)),
             blur: max(8.0, minSide * 0.022),
             color: RGBAColor(hex: shadowHex).cgColor(alpha: shadowAlpha)
         )

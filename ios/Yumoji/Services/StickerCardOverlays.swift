@@ -62,7 +62,7 @@ enum StickerCardOverlays {
 
         context.saveGState()
         context.setShadow(
-            offset: CGSize(width: 0, height: max(2.0, minSide * 0.004)),
+            offset: CGSize(width: 0, height: -max(2.0, minSide * 0.004)),
             blur: max(4.0, minSide * 0.009),
             color: RGBAColor(hex: 0x3A2414).cgColor(alpha: 0.16)
         )

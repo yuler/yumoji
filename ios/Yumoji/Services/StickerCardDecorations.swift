@@ -312,7 +312,7 @@ enum StickerCardDecorations {
         context.clip(using: .evenOdd)
 
         context.setShadow(
-            offset: CGSize(width: 0, height: max(2.0, minSide * 0.005)),
+            offset: CGSize(width: 0, height: -max(2.0, minSide * 0.005)),
             blur: max(6.0, minSide * 0.014),
             color: RGBAColor(hex: 0x3A2818).cgColor(alpha: 0.16)
         )
