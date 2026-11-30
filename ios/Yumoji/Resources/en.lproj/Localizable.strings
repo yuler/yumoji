@@ -57,13 +57,29 @@
 /* Export Sheet */
 "export.title" = "Export & Share";
 "export.done" = "Done";
+"export.tab.background" = "Background";
+"export.tab.decoration" = "Decor";
 "export.background.label" = "Background";
 "export.background.transparent" = "None";
 "export.background.custom" = "Custom";
-"export.background.custom.hint" = "Long press a custom swatch to remove";
+"export.background.custom.hint" = "Long press custom swatch to edit";
+"export.background.edit" = "Edit Color";
 "export.background.remove" = "Remove Color";
+"export.paper.dot_grid" = "Dots";
+"export.paper.graph" = "Grid";
+"export.gradient.peach" = "Peach";
+"export.gradient.matcha" = "Matcha";
+"export.gradient.sky" = "Sky";
+"export.gradient.midnight" = "Night";
+"export.decoration.none" = "None";
+"export.decoration.polaroid" = "Polaroid";
+"export.decoration.washi_tape" = "Tape";
+"export.decoration.sparkles" = "Sparkles";
+"export.decoration.stamp" = "Stamp";
+"export.watermark.toggle" = "Watermark";
 "export.format.transparent" = "Transparent PNG · Original size";
-"export.format.square" = "With background · 1:1 Square";
+"export.format.square" = "Share Card · 1:1 Square";
+"export.format.portrait" = "Share Card · 3:4 Portrait";
 
 /* Stage */
 "stage.no_subject.title" = "Couldn't find a subject for a sticker";
