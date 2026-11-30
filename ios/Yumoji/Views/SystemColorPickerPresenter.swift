@@ -28,7 +28,7 @@ struct SystemColorPickerPresenter: UIViewControllerRepresentable {
     }
 
     @MainActor
-    final class Coordinator: NSObject, UIColorPickerViewControllerDelegate, UIPresentationControllerDelegate {
+    final class Coordinator: NSObject, UIColorPickerViewControllerDelegate, UIAdaptivePresentationControllerDelegate {
         var parent: SystemColorPickerPresenter
         private weak var activePicker: UIColorPickerViewController?
         private var isAttemptingPresentation = false
