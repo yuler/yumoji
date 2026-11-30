@@ -262,24 +262,6 @@ enum StickerCardDecorations {
         context.restoreGState()
     }
 
-    // MARK: - Foreground Decorations
-
-    static func drawForegroundDecoration(
-        style: ExportCardStyle,
-        canvasSize: CGSize,
-        stickerRect: CGRect,
-        in context: CGContext
-    ) {
-        switch style.decoration {
-        case .none, .polaroid, .postageStamp:
-            break
-        case .washiTape:
-            drawWashiTape(canvasSize: canvasSize, style: style, in: context)
-        case .sparkles:
-            drawSparkles(canvasSize: canvasSize, stickerRect: stickerRect, style: style, in: context)
-        }
-    }
-
     private static func drawPostageStampFrame(
         canvasSize: CGSize,
         style: ExportCardStyle,
