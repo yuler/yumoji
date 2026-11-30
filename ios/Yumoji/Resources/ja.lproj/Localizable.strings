@@ -57,13 +57,29 @@
 /* Export Sheet */
 "export.title" = "書き出しと共有";
 "export.done" = "完了";
+"export.tab.background" = "背景";
+"export.tab.decoration" = "デコ";
 "export.background.label" = "背景色";
 "export.background.transparent" = "透過";
 "export.background.custom" = "カスタム";
-"export.background.custom.hint" = "カスタム色を長押しで削除";
+"export.background.custom.hint" = "カスタム色を長押しで編集・削除";
+"export.background.edit" = "色を変更";
 "export.background.remove" = "この色を削除";
+"export.paper.dot_grid" = "ドット";
+"export.paper.graph" = "方眼";
+"export.gradient.peach" = "ピーチ";
+"export.gradient.matcha" = "抹茶";
+"export.gradient.sky" = "スカイ";
+"export.gradient.midnight" = "ナイト";
+"export.decoration.none" = "なし";
+"export.decoration.polaroid" = "ポラロイド";
+"export.decoration.washi_tape" = "マステ";
+"export.decoration.sparkles" = "きらきら";
+"export.decoration.stamp" = "切手";
+"export.watermark.toggle" = "透かし";
 "export.format.transparent" = "透過 PNG · 元サイズ";
-"export.format.square" = "背景付き · 1:1 スクエア";
+"export.format.square" = "共有カード · 1:1 スクエア";
+"export.format.portrait" = "共有カード · 3:4 縦長";
 
 /* Stage */
 "stage.no_subject.title" = "ステッカーにできる被写体が見つかりません";

@@ -57,13 +57,29 @@
 /* Export Sheet */
 "export.title" = "导出与分享";
 "export.done" = "完成";
+"export.tab.background" = "背景";
+"export.tab.decoration" = "装饰";
 "export.background.label" = "背景色";
 "export.background.transparent" = "透明";
 "export.background.custom" = "自定义";
-"export.background.custom.hint" = "长按自定义色块可移除";
+"export.background.custom.hint" = "长按自定义色块可编辑或移除";
+"export.background.edit" = "修改颜色";
 "export.background.remove" = "移除此颜色";
+"export.paper.dot_grid" = "点阵";
+"export.paper.graph" = "方格";
+"export.gradient.peach" = "蜜桃";
+"export.gradient.matcha" = "抹茶";
+"export.gradient.sky" = "晴空";
+"export.gradient.midnight" = "星夜";
+"export.decoration.none" = "无";
+"export.decoration.polaroid" = "拍立得";
+"export.decoration.washi_tape" = "胶带";
+"export.decoration.sparkles" = "闪星";
+"export.decoration.stamp" = "邮票";
+"export.watermark.toggle" = "水印";
 "export.format.transparent" = "透明 PNG · 原尺寸";
-"export.format.square" = "带背景 · 1:1 方形";
+"export.format.square" = "分享卡 · 1:1 方形";
+"export.format.portrait" = "分享卡 · 3:4 竖版";
 
 /* Stage */
 "stage.no_subject.title" = "没找到可以抠成贴纸的主体";
